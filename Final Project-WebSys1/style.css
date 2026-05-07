@@ -1,0 +1,66 @@
+body {
+  background-color: lightpink;
+}
+
+body {
+  font-family: calibri;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+}
+
+/* PRODUCTS */
+#products {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.product {
+  text-align: center;
+}
+
+/* CART */
+#cart {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(183, 22, 22);
+  background-color: rgb(222, 165, 196);
+  padding: 15px;
+  width: 260px;
+}
+
+button {
+  margin: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* BADGE */
+#cart-count {
+  background: rgb(217, 10, 89);
+  color: rgb(255, 255, 255);
+  padding: 5px 10px;
+  border-radius: 50%;
+}
+
+/* SEARCH */
+#search {
+  border: 1px solid rgb(183, 22, 22);
+  background-color: rgb(222, 165, 196);
+  margin-bottom: 20px;
+  padding: 5px;
+  width: 200px;
+}
+
+#add-to-cart {
+  background-color: deeppink;
+  color: aliceblue;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}

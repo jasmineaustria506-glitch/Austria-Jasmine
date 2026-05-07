@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Final Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛒 My Store <span id="cart-count">0</span></h1>
+
+<!-- SEARCH -->
+<input type="text" id="search" placeholder="Search product..." onkeyup="searchProduct()">
+
+<div class="container">
+
+  <!-- PRODUCTS -->
+  <div id="products"></div>
+
+  <!-- CART -->
+  <div id="cart">
+    <h2>Cart</h2>
+    <p id="empty-msg">Cart is empty</p>
+    <ul id="cart-items"></ul>
+
+    <h3>Total: ₱<span id="total">0</span></h3>
+
+    <button onclick="clearCart()">Clear Cart</button>
+    <button onclick="checkout()">Checkout</button>
+    <button class="add-to-cart">add to Cart</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
